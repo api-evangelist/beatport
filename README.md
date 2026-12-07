@@ -76,11 +76,12 @@ Everything profiled for Beatport is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Beatport Domain Security](https://apis.io/security/beatport/beatport-domain-security/)
+- [Beatport Vulnerability Disclosure](https://apis.io/security/beatport/beatport-vulnerability-disclosure/)
 
 ## Where to find this API
 
@@ -88,12 +89,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.beatport.com)
 - [Pricing](https://www.beatport.com/pricing)
-- [Terms of service](https://support.beatport.com/hc/en-us/articles/4413335205268-Terms-and-Conditions)
-- [Privacy policy](https://support.beatport.com/hc/en-us/articles/4413334796436-Privacy-Policy)
 
 ## API Evangelist rating
 
-**Kin Score 9.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 9.4** — minimal · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -127,6 +126,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
